@@ -133,7 +133,7 @@ This project helped in understanding:
 
 ## 👨‍💻 Author
 
-**Udhaya Hariish**
+**Udhaya Hariish K S**
 
 🔗 GitHub: https://github.com/Udhayahariish
 
